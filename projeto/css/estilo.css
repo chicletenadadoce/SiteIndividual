@@ -1,0 +1,111 @@
+#escudo {
+    margin-left:675px;
+    width: 550px;
+    height: 550px;
+}
+
+header {
+    height: 400px;
+    background-image: url("../assets/torcida.jpg");
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.produtos{
+    margin-left: 50px;
+    color: #000000;
+    background-color: rgb(255, 255, 255);
+    width: 150px;
+    height: 25px;
+}
+
+.preços{
+    margin-left: 50px;
+    color: #000000;
+    background-color: rgb(255, 255, 255);
+    width: 80px;
+    height: 25px;
+}
+.introdução{
+    text-align: center;
+    color : #ffffff
+}
+
+
+.card{
+    width: 250px;
+    margin-left: 100px;
+}
+
+#titulo{
+    font-size: 100px;
+}
+
+#bolas{
+    margin-left: 500px;
+    margin-right: 500px;
+    background-color: #000000;
+    color: #fff;
+    font-size: 65px;
+
+    height: 100px;
+    background-image: url("../assets/bola.jpg");
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#camisas{
+    margin-left: 500px;
+    margin-right: 500px;
+    background-color: #000000;
+    color: #fff;
+    font-size: 65px;
+    height: 100px;
+
+    background-image: url("../assets/camisas.jpg");
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: columm;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.85;
+    text-align: center
+
+}
+
+
+footer{
+    text-align: center;
+    font-size: 45px;
+    color: white;
+    background-color: #000000;
+    height: 90px
+}
+
+#bolas{
+    height: 100px;
+    background-image: url("../assets/bola.jpg");
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: columm;
+    justify-content: center;
+    align-items: center;
+}
